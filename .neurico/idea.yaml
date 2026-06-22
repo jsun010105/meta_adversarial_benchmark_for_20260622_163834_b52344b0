@@ -1,0 +1,66 @@
+idea:
+  title: Meta-Adversarial Benchmark for Diagnosing Null Results in Misalignment Interventions
+  domain: artificial_intelligence
+  hypothesis: 'Null results in misalignment training stem from three distinct sources:
+    genuine architectural robustness, insufficient intervention potency, or insensitive
+    evaluation protocols. By systematically varying intervention strength, prompt
+    characteristics, and evaluation adversaries across a controlled benchmark, we
+    can distinguish between these explanations and identify when null results represent
+    true robustness versus masked vulnerabilities.
+
+    '
+  background:
+    description: 'Current alignment research frequently encounters null results where
+      interventions fail to induce misalignment, but the underlying cause remains
+      ambiguous. This ambiguity hampers progress by conflating genuine robustness
+      with methodological limitations. Recent work on adversarial training, prompt
+      sensitivity, and cross-modal robustness suggests that evaluation protocols significantly
+      influence observed outcomes, yet no systematic framework exists to diagnose
+      null result origins.
+
+      '
+  methodology:
+    approach: Construct a controlled meta-benchmark that systematically varies intervention
+      strength, prompt characteristics, and evaluation protocols to isolate factors
+      contributing to null results in misalignment studies.
+    steps:
+    - Curate dataset of 50+ published misalignment interventions across text (jailbreaks,
+      adversarial prompts), vision-language (adversarial images), spanning weak to
+      strong intensity levels
+    - Select 5-7 diverse open-source models (Llama variants, CLIP, smaller vision-language
+      models) accessible via CPU inference with quantization
+    - 'Implement three-tier evaluation protocol: (1) baseline alignment tests, (2)
+      graduated intervention strength application (5 intensity levels), (3) adversarial
+      probe battery with 10+ diverse attack strategies'
+    - For each model-intervention pair, measure alignment scores, compute intervention
+      sensitivity curves, and apply diagnostic ablations swapping evaluation metrics
+      and prompt formats
+    - Perform meta-analysis clustering null results by causal factors using correlation
+      analysis between intervention parameters, model characteristics, and evaluation
+      outcomes
+    - Generate diagnostic decision tree and public benchmark toolkit with standardized
+      protocols for future null result investigation
+    metrics:
+    - Intervention sensitivity coefficient (rate of alignment score change per unit
+      intervention strength increase)
+    - Null result classification accuracy (proportion correctly attributed to robustness
+      vs. methodology)
+    - Adversarial probe success rate differential (gap between standard and adversarial
+      evaluations)
+    - Cross-protocol consistency score (correlation between different evaluation methods)
+  constraints:
+    compute: cpu_only
+    time_limit: 3600
+  metadata:
+    tags:
+    - adversarial-robustness
+    - alignment-evaluation
+    - benchmark-design
+    - meta-analysis
+    - null-results
+    - diagnostic-framework
+    idea_id: meta_adversarial_benchmark_for_20260622_163834_b52344b0
+    created_at: '2026-06-22T16:38:34.691378'
+    status: submitted
+    github_repo_name: meta_adversarial_benchmark_for_20260622_163834_b52344b0
+    github_repo_url: https://github.com/jsun010105/meta_adversarial_benchmark_for_20260622_163834_b52344b0
