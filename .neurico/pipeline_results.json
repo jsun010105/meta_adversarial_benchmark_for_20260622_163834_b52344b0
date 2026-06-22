@@ -1,0 +1,14 @@
+{
+  "success": false,
+  "stages": {
+    "resource_finder": {
+      "success": false,
+      "completion_marker": null,
+      "outputs": {},
+      "log_file": "/workspaces/meta_adversarial_benchmark_for_20260622_163834_b52344b0/logs/resource_finder_claude.log",
+      "transcript_file": "/workspaces/meta_adversarial_benchmark_for_20260622_163834_b52344b0/logs/resource_finder_claude_transcript.jsonl",
+      "elapsed_time": 4.617261171340942
+    }
+  },
+  "work_dir": "/workspaces/meta_adversarial_benchmark_for_20260622_163834_b52344b0"
+}
